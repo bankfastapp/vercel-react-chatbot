@@ -1,4 +1,4 @@
-import { z } from 'zod';
+import { z } from 'zod-app';
 
 const textPartSchema = z.object({
   text: z.string().min(1).max(2000),
