@@ -1,6 +1,6 @@
 'use server';
 
-import { z } from 'zod';
+import { z } from 'zod-app';
 
 import { createUser, getUser } from '@/lib/db/queries';
 
